@@ -1,0 +1,22 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+
+# Claude AI
+.claude/
+
+# Laravel (workable-admin has its own .gitignore, but cover root-level artifacts)
+workable-admin/vendor/
+workable-admin/node_modules/
+workable-admin/public/hot
+workable-admin/public/storage
+workable-admin/storage/*.key
+workable-admin/.env
+workable-admin/.env.backup
+workable-admin/.phpunit.result.cache
